@@ -4,145 +4,62 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#faf3e6">
-  <meta name="description" content="7 видеоуроков «Первый бот в MyBotica» и PDF со 125 готовыми промптами.">
-  <title>Ваш подарок от MyBotica</title>
-  <style>
-    :root {
-      --paper: #faf3e6;
-      --ink: #103f31;
-      --forest: #0c4836;
-      --sage: #dce8cb;
-      --berry: #aa2348;
-      --white: #fffaf0;
-      font: 16px/1.5 Manrope, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background: var(--paper);
-      color: var(--ink);
-    }
-    *, *::before, *::after { box-sizing: border-box; }
-    body { margin: 0; }
-    .wrap { width: min(1120px, calc(100% - 64px)); margin-inline: auto; }
-    .header { padding-block: clamp(24px, 5vh, 52px); }
-    .logo { display: block; width: clamp(174px, 22vw, 226px); height: auto; }
-    .gift {
-      display: grid;
-      grid-template-columns: minmax(0, 1.22fr) minmax(0, 1fr);
-      grid-template-areas: "title art" "details art" "actions art";
-      column-gap: clamp(32px, 6vw, 96px);
-      align-items: start;
-      margin-block: clamp(12px, 4vh, 44px) 48px;
-    }
-    .title {
-      grid-area: title;
-      margin: 0;
-      font-size: clamp(46px, 6.4vw, 93px);
-      font-weight: 850;
-      letter-spacing: -.065em;
-      line-height: .96;
-    }
-    .title span { display: block; }
-    .details {
-      grid-area: details;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px clamp(22px, 4vw, 48px);
-      margin: 24px 0 30px;
-      padding: 0;
-      list-style: none;
-    }
-    .details li { display: grid; align-content: start; }
-    .details strong { font-size: clamp(20px, 2.4vw, 27px); line-height: 1.15; }
-    .details span { font-size: 15px; margin-block-start: 4px; }
-    .art {
-      grid-area: art;
-      align-self: stretch;
-      min-height: 410px;
-      margin: 0;
-      display: grid;
-      place-items: center;
-      padding: clamp(24px, 4vw, 52px);
-      border-radius: 48% 48% 36px 36px / 41% 41% 36px 36px;
-      background: var(--sage);
-    }
-    .dragon { display: block; width: min(100%, 306px); height: auto; }
-    .choice { grid-area: actions; }
-    .choice p { margin: 0; font-size: 16px; }
-    .choice nav {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 10px;
-      margin: 12px 0;
-    }
-    .action {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      min-height: 54px;
-      padding: 12px clamp(13px, 2.4vw, 22px);
-      border-radius: 16px;
-      background: var(--forest);
-      color: var(--white);
-      font-size: 17px;
-      font-weight: 750;
-      text-decoration: none;
-      white-space: nowrap;
-      transition: background-color .18s ease, translate .18s ease;
-    }
-    .action:first-child { background: var(--berry); }
-    .action:hover { background: var(--ink); translate: 0 -2px; }
-    .action:focus-visible { outline: 3px solid var(--berry); outline-offset: 3px; }
-    .action span[aria-hidden] { font-size: 21px; line-height: 1; }
-    @media (max-width: 760px) {
-      .wrap { width: calc(100% - 40px); }
-      .header { padding-block: 24px; }
-      .gift {
-        grid-template-columns: minmax(0, 1fr) clamp(96px, 27vw, 163px);
-        grid-template-areas: "title art" "details details" "actions actions";
-        column-gap: 12px;
-        align-items: center;
-        margin-block-start: 12px;
-      }
-      .title { font-size: clamp(36px, 8.3vw, 62px); }
-      .art {
-        min-height: 0;
-        min-block-size: clamp(112px, 33vw, 202px);
-        padding: 8px;
-        border-radius: 48% 48% 20px 20px / 40% 40% 20px 20px;
-      }
-      .dragon { width: min(100%, 122px); }
-      .details { margin-block: 24px; }
-      .details strong { font-size: 20px; }
-      .details span { font-size: 14px; }
-    }
-    @media (max-width: 360px) {
-      .action { gap: 5px; padding-inline: 10px; font-size: 15px; }
-      .action span[aria-hidden] { font-size: 18px; }
-    }
-    @media (prefers-reduced-motion: reduce) { .action { transition: none; } }
-  </style>
+  <meta name="theme-color" content="#fcebd7">
+  <meta name="description" content="7 бесплатных видеоуроков «Первый бот в MyBotica» и сборник из 125 готовых промптов в PDF.">
+  <title>Соберите своего первого ИИ-бота · MyBotica</title>
+  <link rel="preload" href="assets/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="header wrap">
-    <img class="logo" src="assets/mybotica-logo.svg" width="309" height="48" alt="MyBotica">
-  </header>
-  <main class="gift wrap">
-    <h1 class="title"><span>Заберите</span> <span>подарок</span></h1>
-    <ul class="details">
-      <li><strong>7 видеоуроков</strong><span>«Первый бот в MyBotica»</span></li>
-      <li><strong>125 промптов</strong><span>Сборник в PDF</span></li>
-    </ul>
-    <figure class="art">
-      <img class="dragon" src="assets/mybotica-dragon.webp" width="496" height="625" alt="">
-    </figure>
-    <div class="choice">
-      <p>Где вам удобнее получить подарок?</p>
-      <nav aria-label="Выбрать мессенджер">
-        <a class="action" href="https://t.me/MyBoticapro_bot?start=firstbot"><span>В Telegram</span><span aria-hidden="true">↗</span></a>
-        <a class="action" href="https://max.ru/id027402381827_3_bot?start=firstbot"><span>В MAX</span><span aria-hidden="true">↗</span></a>
-      </nav>
-      <p>В боте нажмите «Запустить».</p>
-    </div>
-  </main>
+  <div class="page">
+    <header class="brand">
+      <img src="assets/mybotica-logo.svg" width="309" height="48" alt="MyBotica">
+    </header>
+
+    <main class="gift" aria-labelledby="gift-title">
+      <h1 id="gift-title" class="gift-title">
+        <span>Соберите своего</span>
+        <span>первого <span class="title-mark">ИИ-бота</span></span>
+      </h1>
+
+      <img class="gift-art" src="assets/gift-illustration.webp"
+        srcset="assets/gift-illustration-480.webp 480w, assets/gift-illustration.webp 1000w"
+        sizes="(max-width: 520px) 286px, (max-width: 859px) 380px, 48vw"
+        width="1000" height="1250" alt="" fetchpriority="high">
+
+      <ul class="materials">
+        <li>
+          <img class="material-icon" src="assets/video.webp" width="190" height="170" alt="">
+          <div>
+            <strong>7 видеоуроков</strong>
+            <span>Первый бот в MyBotica</span>
+          </div>
+        </li>
+        <li>
+          <img class="material-icon" src="assets/prompts.webp" width="180" height="174" alt="">
+          <div>
+            <strong>125 готовых промптов</strong>
+            <span>Сборник в PDF</span>
+          </div>
+        </li>
+      </ul>
+
+      <div class="choice">
+        <nav class="actions" aria-label="Где получить материалы">
+          <a class="action action-telegram" href="https://t.me/MyBoticapro_bot?start=firstbot">
+            <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M22.4 3.2a1.2 1.2 0 0 0-1.3-.2L2.2 10.3c-.9.4-.9 1.2.1 1.5l4.8 1.5 11.1-7c.5-.3.8 0 .4.3L9.7 14.7l-.3 4.9c.4 0 .6-.2.9-.5l2.4-2.3 5.1 3.7c.9.5 1.5.2 1.7-.9l3.2-15.2c.1-.6 0-1-.3-1.2Z"/>
+            </svg>
+            Забрать в Telegram
+          </a>
+          <a class="action action-max" href="https://max.ru/id027402381827_3_bot?start=firstbot">
+            <img src="assets/max.webp" width="96" height="95" alt="">
+            Забрать в MAX
+          </a>
+        </nav>
+        <p>В боте нажмите «Запустить»</p>
+      </div>
+    </main>
+  </div>
 </body>
 </html>
