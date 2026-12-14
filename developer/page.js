@@ -79,6 +79,18 @@ if (modal.showModal) {
 document.querySelector('a[href="#payment"]').addEventListener('click', () => {
   document.getElementById('payment').open = true;
 });
+// Opening a short answer can collapse a much taller one above it.
+for (const question of document.querySelectorAll('.files summary')) {
+  question.addEventListener('click', () => {
+    requestAnimationFrame(() => {
+      if (!question.parentElement.open) return;
+      const top = question.getBoundingClientRect().top;
+      if (top < 0 || top > window.innerHeight * .65) {
+        question.scrollIntoView({block:'start'});
+      }
+    });
+  });
+}
 if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const observer = new IntersectionObserver(entries => {
     for (const entry of entries) if (entry.isIntersecting) {
